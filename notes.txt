@@ -1,0 +1,21 @@
+=========================================
+GIT SECURITY PROTOCOL: CLOAKING VENV
+=========================================
+If the virtual environment folder (JARVIS/) 
+accidentally appears in 'git status' as a 
+tracked file, execute these steps:
+
+1. Update .gitignore at the project root:
+   Add line: JARVIS/
+
+2. Force Git to forget the folder:
+   git rm -r --cached JARVIS/
+
+3. Confirm the folder is hidden:
+   git status
+   (JARVIS/ should no longer appear in green)
+
+4. Commit the 'forgetting' action:
+   git add .
+   git commit -m "chore: removed venv from tracking"
+=========================================

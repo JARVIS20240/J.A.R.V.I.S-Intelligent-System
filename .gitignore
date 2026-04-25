@@ -1,0 +1,5 @@
+.env
+JARVIS/
+__pycache__/
+*.pyc
+
